@@ -1,4 +1,4 @@
-## Hi there 👋
+
 <h1 align="center">Hi 👋, I'm Deepak karki</h1>
 <h3 align="center">A tech freak from Nepal.</h3>
 
