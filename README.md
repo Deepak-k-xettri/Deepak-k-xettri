@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/OS-Arch%20Linux-808080?style=flat-square&logo=archlinux&logoColor=white" />
   <img src="https://img.shields.io/badge/Editor-VS%20Code-808080?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=Vyxo&style=flat-square&color=808080&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=Deepak-k-xettri&style=flat-square&color=808080&label=PROFILE+VIEWS" />
 </p>
 
 ---
@@ -65,12 +65,12 @@ A few things I've worked on:
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vyxo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=CCCCCC&text_color=AAAAAA&icon_color=AAAAAA" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vyxo&layout=compact&hide_border=true&bg_color=0D1117&title_color=CCCCCC&text_color=AAAAAA" alt="Top languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=Vyxo&theme=transparent&hide_border=true&background=0D1117&ring=AAAAAA&fire=AAAAAA&currStreakLabel=CCCCCC&sideLabels=AAAAAA&dates=777777" alt="GitHub contribution streak" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=Deepak-k-xettri&theme=transparent&hide_border=true&background=0D1117&ring=AAAAAA&fire=AAAAAA&currStreakLabel=CCCCCC&sideLabels=AAAAAA&dates=777777" alt="GitHub contribution streak" />
 </p>
 
 ---
@@ -78,11 +78,11 @@ A few things I've worked on:
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vyxo&bg_color=0D1117&color=AAAAAA&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Deepak-k-xettri&bg_color=0D1117&color=AAAAAA&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vyxo/Vyxo/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/Deepak-k-xettri/Deepak-k-xettri/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
 </p>
 
 ---
